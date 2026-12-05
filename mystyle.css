@@ -62,4 +62,7 @@ h3 {
   align-items: center;
   gap: 1.5em;
 }
+.caption {
+  align-items: center;
+}
 }
