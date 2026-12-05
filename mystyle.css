@@ -56,7 +56,9 @@ h3 {
 }
 
 @media (max-width: 768px) {
-.photo img {
-  width: 100%;
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5em;
 }
 }
