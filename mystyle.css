@@ -4,8 +4,6 @@ html {
 }
 * {
   font-size: 1rem;
-
-    /* no scroll bars, don't specify width at all */
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -43,13 +41,13 @@ h3 {
   width: 100%;
 }
 
-/*.photo img{
+.photo img{
   max-width: 300px;
-}*/
+}
 
 .caption {
   margin: 10px 0;
-  /*max-width: 300px;*/
+  max-width: 300px;
   flex-wrap: wrap;
 }
 
